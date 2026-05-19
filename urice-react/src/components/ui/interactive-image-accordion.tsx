@@ -16,6 +16,7 @@ const fileNames = [
 
 export function LandingAccordionItem({ items }: AccordionProps) {
 	const [activeIndex, setActiveIndex] = useState(items.length - 1);
+	const basePath = process.env.NODE_ENV === 'production' ? '/URICE' : '';
 
 	return (
 		<div className="flex flex-row items-center justify-center gap-2 overflow-x-auto py-8 h-[500px]">
@@ -33,7 +34,7 @@ export function LandingAccordionItem({ items }: AccordionProps) {
 						className="flex flex-col h-full items-stretch relative overflow-hidden rounded-xl cursor-pointer transition-all duration-500 ease-out flex-shrink-0"
 					>
 						<img
-							src={`/proyectos/${fileNames[index]}`}
+							src={`${basePath}/proyectos/${fileNames[index]}`}
 							alt={item.title}
 							className="flex-1 w-full object-cover"
 						/>
