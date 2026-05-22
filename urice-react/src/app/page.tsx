@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Layout, Palette, BarChart3, Zap, Gauge, Globe, MessageCircle, ArrowDown, CheckCircle2, Star, TrendingUp, Shield, Clock, Award } from "lucide-react";
 import { LandingAccordionItem } from "@/components/ui/interactive-image-accordion";
+import FacebookBanner from "@/components/FacebookBanner";
 import { motion, useScroll, useTransform } from "framer-motion";
 
 const servicios = [
@@ -323,6 +324,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Facebook Banner */}
+      <FacebookBanner />
 
       {/* Portafolio */}
       <section id="portafolio" className="py-24 px-6 bg-white relative z-10">
