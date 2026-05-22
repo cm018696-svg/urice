@@ -97,11 +97,12 @@ export default function FacebookBanner() {
 
                 {/* Card 1 */}
                 <motion.div
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: -30, rotate: -4.5 }}
+                  whileInView={{ opacity: 1, x: 0, rotate: -4.5 }}
+                  whileHover={{ scale: 1.03 }}
                   transition={{ delay: 0.1 }}
-                  className="absolute top-[6px] left-[24px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10"
-                  style={{ transform: "rotate(-4.5deg)" }}
+                  className="absolute top-[6px] left-[24px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10 cursor-pointer"
+                  style={{ rotate: -4.5 }}
                 >
                   <div className="absolute -top-[7px] left-1/2 -translate-x-1/2 z-20">
                     <div
@@ -137,11 +138,12 @@ export default function FacebookBanner() {
 
                 {/* Card 2 */}
                 <motion.div
-                  initial={{ opacity: 0, x: 30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: 30, rotate: 3.5 }}
+                  whileInView={{ opacity: 1, x: 0, rotate: 3.5 }}
+                  whileHover={{ scale: 1.03 }}
                   transition={{ delay: 0.2 }}
-                  className="absolute top-[155px] right-[20px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10"
-                  style={{ transform: "rotate(3.5deg)" }}
+                  className="absolute top-[155px] right-[20px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10 cursor-pointer"
+                  style={{ rotate: 3.5 }}
                 >
                   <div className="absolute -top-[7px] left-1/2 -translate-x-1/2 z-20">
                     <div
@@ -177,11 +179,12 @@ export default function FacebookBanner() {
 
                 {/* Card 3 */}
                 <motion.div
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: -30, rotate: 2 }}
+                  whileInView={{ opacity: 1, x: 0, rotate: 2 }}
+                  whileHover={{ scale: 1.03 }}
                   transition={{ delay: 0.3 }}
-                  className="absolute top-[285px] left-[36px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10"
-                  style={{ transform: "rotate(2deg)" }}
+                  className="absolute top-[285px] left-[36px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10 cursor-pointer"
+                  style={{ rotate: 2 }}
                 >
                   <div className="absolute -top-[7px] left-1/2 -translate-x-1/2 z-20">
                     <div
@@ -216,11 +219,12 @@ export default function FacebookBanner() {
 
                 {/* Card 4 */}
                 <motion.div
-                  initial={{ opacity: 0, x: 30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: 30, rotate: -3 }}
+                  whileInView={{ opacity: 1, x: 0, rotate: -3 }}
+                  whileHover={{ scale: 1.03 }}
                   transition={{ delay: 0.4 }}
-                  className="absolute top-[415px] right-[30px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10"
-                  style={{ transform: "rotate(-3deg)" }}
+                  className="absolute top-[415px] right-[30px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10 cursor-pointer"
+                  style={{ rotate: -3 }}
                 >
                   <div className="absolute -top-[7px] left-1/2 -translate-x-1/2 z-20">
                     <div
@@ -256,11 +260,12 @@ export default function FacebookBanner() {
 
                 {/* Card 5 */}
                 <motion.div
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: -30, rotate: 1.5 }}
+                  whileInView={{ opacity: 1, x: 0, rotate: 1.5 }}
+                  whileHover={{ scale: 1.03 }}
                   transition={{ delay: 0.5 }}
-                  className="absolute top-[540px] left-[58px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10"
-                  style={{ transform: "rotate(1.5deg)" }}
+                  className="absolute top-[540px] left-[58px] w-[255px] bg-white rounded-xl p-[16px_18px_14px] shadow-[0_4px_20px_rgba(0,0,0,0.06),0_8px_40px_rgba(0,0,0,0.04)] z-10 cursor-pointer"
+                  style={{ rotate: 1.5 }}
                 >
                   <div className="absolute -top-[7px] left-1/2 -translate-x-1/2 z-20">
                     <div
