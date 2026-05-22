@@ -7,8 +7,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: isProd ? '/URICE' : '',
-  assetPrefix: isProd ? '/URICE' : '',
+  // Since we are deploying to a custom domain (urice.online), no basePath is needed.
+  basePath: '',
+  assetPrefix: '',
 };
 
 export default nextConfig;

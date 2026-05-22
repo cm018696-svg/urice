@@ -16,7 +16,7 @@ const fileNames = [
 
 export function LandingAccordionItem({ items }: AccordionProps) {
 	const [activeIndex, setActiveIndex] = useState(items.length - 1);
-	const basePath = process.env.NODE_ENV === 'production' ? '/URICE' : '';
+	const basePath = '';
 
 	return (
 		<div className="flex flex-row items-center justify-center gap-2 overflow-x-auto py-8 h-[500px]">
