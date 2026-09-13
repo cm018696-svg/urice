@@ -408,12 +408,12 @@ export default function Home() {
             <div>
               <h3 className="text-sm font-semibold text-[#1A1A1A] mb-3">Contact Information</h3>
               <div className="space-y-1 text-sm text-gray-500">
-                <p>Carlos Morales</p>
-                <p>cm014316@gmail.com</p>
-                <p>+58 4249082268</p>
-                <p>Calle Negro Primero, Casa Nmr 8</p>
-                <p>Tucupita, Delta Amacuro 6401</p>
-                <p>Venezuela</p>
+                <p> urice</p>
+                <p>ungmail@gmail.com</p>
+                <p>2026</p>
+                <p>en alguna ciudad</p>
+                <p>algun pais del mundo </p>
+                <p> </p>
               </div>
             </div>
             <div>
